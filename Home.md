@@ -13,14 +13,20 @@ This tool is very simple to resize the image. All we need to include three attri
 ***
 
 include the plugin path in the header.
+***
+
 <script src="ImgAlignment.js"></script>
 
 call the below code in the end of body tag:
+***
+
 $(window).load(function(){
 		$(".alignimg").imgAlignment();
 	});
 
 Css:
+***
+
 <style type="text/css">
 	.parentimgPod{
 		position:absolute;

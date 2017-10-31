@@ -8,8 +8,9 @@ data-height="150" (height of the pod)**
 ***
 
 
-## Sample Image Tag below:
+Sample Image Tag below:
 ***
+
 <img src="img/test1.jpg" class="alignimg" data-width="200" data-height="150" />
 
 ## Resources Need:

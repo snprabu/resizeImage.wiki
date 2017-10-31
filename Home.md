@@ -2,7 +2,9 @@
 
 This tool is very simple to resize the image. All we need to include three attributes with the image tag.
 
-> **class="alignimg" data-width="200" (width of the pod) data-height="150" (height of the pod)**
+> **class="alignimg" 
+data-width="200" (width of the pod) 
+data-height="150" (height of the pod)**
 
 ## Sample Image Tag below:
 ***
@@ -11,22 +13,18 @@ This tool is very simple to resize the image. All we need to include three attri
 
 ## Resources Need:
 ***
-
 include the plugin path in the header.
 ***
-
 <script src="ImgAlignment.js"></script>
 
 call the below code in the end of body tag:
 ***
-
 $(window).load(function(){
 		$(".alignimg").imgAlignment();
 	});
 
 Css:
 ***
-
 <style type="text/css">
 	.parentimgPod{
 		position:absolute;
